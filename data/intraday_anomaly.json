@@ -1,7 +1,18 @@
 {
-  "has_anomaly": false,
-  "anomaly_count": 0,
-  "anomalies": [],
-  "summary": "盘中无异动，保持静默",
-  "check_time": "2026-12-07 20:05:12"
+  "has_anomaly": true,
+  "anomaly_count": 1,
+  "anomalies": [
+    {
+      "type": "板块级转强",
+      "level": "high",
+      "industry": "",
+      "avg_pct": 3.65,
+      "stock_count": 5378,
+      "leader": "301661",
+      "reason": "领涨股301661(301661)涨幅372.7%",
+      "description": "板块平均涨幅3.7%，5378只股票上涨"
+    }
+  ],
+  "summary": "板块级转强1起",
+  "check_time": "2026-12-08 12:23:41"
 }
