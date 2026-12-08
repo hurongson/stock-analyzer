@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-08",
+  "time": "14:30",
+  "market_timing": {
+    "error": "无法获取指数数据",
+    "sentiment": "未知",
+    "sentiment_score": 50,
+    "position": "50%"
+  },
+  "picks": [],
+  "all_picks": [],
+  "top_picks": [],
+  "special_picks": [],
+  "total_count": 0,
+  "top_count": 0,
+  "special_count": 0,
+  "market_sentiment": {
+    "phase": "高潮",
+    "risk_regime": "健康",
+    "zhaban_count": 25,
+    "zhaban_rate": 18.8,
+    "dieting_count": 4,
+    "idx_weak_pct": 0.0,
+    "limit_up_count": 108,
+    "max_limit_board": 0,
+    "lianban_count": 0,
+    "dragon_alive": false,
+    "zt_data_date": "20261209",
+    "market_status": "强势上涨",
+    "sh_pct": 1.0824216456667226,
+    "cyb_pct": 0,
+    "max_results": 15,
+    "score_threshold": 30,
+    "min_locks": 2,
+    "run_timing": "盘前",
+    "stale_warning": "盘前运行，情绪基于上一交易日存在滞后；尾盘买入请以14:30结果为准"
+  },
+  "auto_check": {
+    "enabled": true,
+    "checked": 0,
+    "passed": 0,
+    "warned": 0,
+    "rejected": 0,
+    "items": [],
+    "rejected_items": [],
+    "warned_items": [],
+    "sector_data_skipped": false,
+    "alert": false,
+    "all_rejected": false,
+    "all_pass": false
+  },
+  "summary": {
+    "total_stocks": 5378,
+    "initial_filtered": 88,
+    "final_picks": 0,
+    "sentiment_phase": "高潮",
+    "limit_up_count": 108
+  }
+}
