@@ -1,17 +1,7 @@
 {
-  "has_anomaly": true,
-  "anomaly_count": 1,
-  "anomalies": [
-    {
-      "type": "板块扩散明显下降",
-      "level": "high",
-      "up_count": 975,
-      "down_count": 4325,
-      "diffusion_ratio": 0.23,
-      "reason": "上涨975只，下跌4325只，涨跌比0.23，市场情绪偏弱",
-      "description": "上涨975只，下跌4325只，涨跌比0.23"
-    }
-  ],
-  "summary": "板块扩散明显下降1起",
-  "check_time": "2026-12-09 21:32:31"
+  "has_anomaly": false,
+  "anomaly_count": 0,
+  "anomalies": [],
+  "summary": "盘中无异动，保持静默",
+  "check_time": "2026-12-10 15:59:50"
 }
