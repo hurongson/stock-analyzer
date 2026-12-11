@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-11",
+  "snapshot_time": "09:27:03",
+  "data_source": "龙头候选池",
+  "in_auction_window": true,
+  "prev_regime": "健康",
+  "candidate_count": 10,
+  "holdings_feedback": {
+    "count": 8,
+    "items": [
+      {
+        "code": "000521",
+        "name": "长虹美菱",
+        "open_pct": 4.56,
+        "price": 6.65,
+        "stop_loss": 6.17,
+        "target": 6.87,
+        "vol_ratio": null,
+        "status": "强势高开",
+        "action": "弱转强，可继续持有，冲高分批止盈"
+      },
+      {
+        "code": "002157",
+        "name": "正邦科技",
+        "open_pct": -0.33,
+        "price": 3.01,
+        "stop_loss": 2.93,
+        "target": 3.26,
+        "vol_ratio": null,
+        "status": "小幅低开",
+        "action": "不及预期，保持警惕、设好止损"
+      },
+      {
+        "code": "000525",
+        "name": "红太阳",
+        "open_pct": -1.43,
+        "price": 5.51,
+        "stop_loss": 5.42,
+        "target": 6.04,
+        "vol_ratio": null,
+        "status": "小幅低开",
+        "action": "不及预期，保持警惕、设好止损"
+      },
+      {
+        "code": "600255",
+        "name": "鑫科材料",
+        "open_pct": -2.99,
+        "price": 2.92,
+        "stop_loss": 2.92,
+        "target": 3.25,
+        "vol_ratio": null,
+        "status": "触及止损",
+        "action": "严格执行止损，不抱侥幸"
+      },
+      {
+        "code": "002195",
+        "name": "岩山科技",
+        "open_pct": -3.22,
+        "price": 5.71,
+        "stop_loss": 5.72,
+        "target": 6.37,
+        "vol_ratio": null,
+        "status": "触及止损",
+        "action": "严格执行止损，不抱侥幸"
+      },
+      {
+        "code": "002456",
+        "name": "欧菲光",
+        "open_pct": -3.73,
+        "price": 6.2,
+        "stop_loss": 6.25,
+        "target": 6.96,
+        "vol_ratio": null,
+        "status": "触及止损",
+        "action": "严格执行止损，不抱侥幸"
+      },
+      {
+        "code": "002076",
+        "name": "星光股份",
+        "open_pct": -4.05,
+        "price": 2.37,
+        "stop_loss": 2.4,
+        "target": 2.67,
+        "vol_ratio": null,
+        "status": "触及止损",
+        "action": "严格执行止损，不抱侥幸"
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "open_pct": -4.56,
+        "price": 4.4,
+        "stop_loss": 4.47,
+        "target": 4.98,
+        "vol_ratio": null,
+        "status": "触及止损",
+        "action": "严格执行止损，不抱侥幸"
+      }
+    ]
+  },
+  "mode": "实时竞价",
+  "picks": [],
+  "top_picks": [],
+  "groups": {},
+  "total_count": 0,
+  "top_count": 0,
+  "elapsed": 13.6
+}
