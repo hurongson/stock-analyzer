@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-16",
+  "time": "14:30",
+  "market_timing": {
+    "indices": {
+      "sh": {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3627.56,
+        "pct_change": -0.14,
+        "trend": {
+          "trend": "偏强震荡",
+          "trend_score": 60,
+          "trend_strength": 5.5,
+          "ma5": 3635.41,
+          "ma10": 3636.77,
+          "ma20": 3602.09,
+          "ma60": 3696.38,
+          "ma120": 3816.73,
+          "bullish_alignment": "False",
+          "bearish_alignment": "False"
+        },
+        "macd": {
+          "dif": -4.223,
+          "dea": -12.1644,
+          "macd": 15.8828,
+          "golden_cross": "False",
+          "death_cross": "False",
+          "hist_increasing": "False",
+          "zero_axis_above": "False"
+        },
+        "rsi": {
+          "rsi6": 64.45,
+          "rsi12": 53.99,
+          "rsi24": 45.81,
+          "status": "正常",
+          "golden_cross": "False"
+        },
+        "kdj": {
+          "k": 55.57,
+          "d": 63.59,
+          "j": 39.52,
+          "golden_cross": "False",
+          "death_cross": "False",
+          "overbought": "False",
+          "oversold": "False",
+          "j_overbought": "False",
+          "j_oversold": "False"
+        },
+        "bollinger": {
+          "upper": 3721.27,
+          "mid": 3602.09,
+          "lower": 3482.92,
+          "width": 6.62,
+          "position": 60.69,
+          "breakout_upper": "False",
+          "breakout_lower": "False",
+          "bandwidth_expanding": "True"
+        },
+        "volume": {
+          "current_volume": 44248335700.0,
+          "vol_ma5": 48538137520.0,
+          "vol_ma10": 48064369250.0,
+          "vol_ma20": 49503389980.0,
+          "volume_ratio": 0.91,
+          "volume_status": "量能正常",
+          "volume_price": "量价配合正常"
+        },
+        "atr": {
+          "atr": 51.85,
+          "atr_ratio": 1.43,
+          "volatility_level": "低波动"
+        },
+        "obv": {
+          "obv": 587155362500.0,
+          "obv_ma10": 628283001740.0,
+          "trend_up": "False",
+          "divergence_bullish": "False"
+        }
+      }
+    },
+    "sentiment": "中性偏多",
+    "sentiment_score": 58,
+    "position": "50-60%",
+    "reasons": []
+  },
+  "picks": [],
+  "all_picks": [],
+  "top_picks": [],
+  "special_picks": [],
+  "total_count": 0,
+  "top_count": 0,
+  "special_count": 0,
+  "market_sentiment": {
+    "phase": "退潮",
+    "risk_regime": "健康",
+    "zhaban_count": 16,
+    "zhaban_rate": 48.5,
+    "dieting_count": 20,
+    "idx_weak_pct": 0.0,
+    "limit_up_count": 17,
+    "max_limit_board": 0,
+    "lianban_count": 0,
+    "dragon_alive": false,
+    "zt_data_date": "20261216",
+    "market_status": "震荡偏弱",
+    "sh_pct": -0.3431062545190394,
+    "cyb_pct": 0,
+    "max_results": 10,
+    "score_threshold": 35,
+    "min_locks": 2,
+    "run_timing": "盘中",
+    "stale_warning": ""
+  },
+  "auto_check": {
+    "enabled": true,
+    "checked": 0,
+    "passed": 0,
+    "warned": 0,
+    "rejected": 0,
+    "items": [],
+    "rejected_items": [],
+    "warned_items": [],
+    "sector_data_skipped": false,
+    "alert": false,
+    "all_rejected": false,
+    "all_pass": false
+  },
+  "summary": {
+    "total_stocks": 5379,
+    "initial_filtered": 88,
+    "final_picks": 0,
+    "sentiment_phase": "退潮",
+    "limit_up_count": 17
+  }
+}
