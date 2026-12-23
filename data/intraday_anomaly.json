@@ -5,13 +5,13 @@
     {
       "type": "板块扩散明显下降",
       "level": "high",
-      "up_count": 1025,
-      "down_count": 4275,
-      "diffusion_ratio": 0.24,
-      "reason": "上涨1025只，下跌4275只，涨跌比0.24，市场情绪偏弱",
-      "description": "上涨1025只，下跌4275只，涨跌比0.24"
+      "up_count": 679,
+      "down_count": 4659,
+      "diffusion_ratio": 0.15,
+      "reason": "上涨679只，下跌4659只，涨跌比0.15，市场情绪偏弱",
+      "description": "上涨679只，下跌4659只，涨跌比0.15"
     }
   ],
   "summary": "板块扩散明显下降1起",
-  "check_time": "2026-12-22 14:29:32"
+  "check_time": "2026-12-23 14:13:01"
 }
