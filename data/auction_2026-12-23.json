@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-23",
+  "snapshot_time": "09:31:23",
+  "data_source": "龙头候选池",
+  "in_auction_window": true,
+  "prev_regime": "健康",
+  "candidate_count": 7,
+  "holdings_feedback": {
+    "count": 2,
+    "items": [
+      {
+        "code": "600048",
+        "name": "保利发展",
+        "open_pct": -0.73,
+        "price": 5.45,
+        "stop_loss": 5.33,
+        "target": 5.94,
+        "vol_ratio": null,
+        "status": "小幅低开",
+        "action": "不及预期，保持警惕、设好止损"
+      },
+      {
+        "code": "002031",
+        "name": "巨轮智能",
+        "open_pct": -5.78,
+        "price": 5.22,
+        "stop_loss": 5.2,
+        "target": 5.79,
+        "vol_ratio": null,
+        "status": "明显低开",
+        "action": "弱转强失败，考虑减仓或离场"
+      }
+    ]
+  },
+  "mode": "实时竞价",
+  "picks": [],
+  "top_picks": [],
+  "groups": {},
+  "total_count": 0,
+  "top_count": 0,
+  "elapsed": 31.3
+}
