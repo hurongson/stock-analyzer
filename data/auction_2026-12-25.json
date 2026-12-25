@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-25",
+  "snapshot_time": "09:30:52",
+  "data_source": "龙头候选池",
+  "in_auction_window": true,
+  "prev_regime": "健康",
+  "candidate_count": 7,
+  "holdings_feedback": {
+    "count": 8,
+    "items": [
+      {
+        "code": "000425",
+        "name": "徐工机械",
+        "open_pct": -0.15,
+        "price": 6.58,
+        "stop_loss": 6.41,
+        "target": 7.14,
+        "vol_ratio": null,
+        "status": "小幅低开",
+        "action": "不及预期，保持警惕、设好止损"
+      },
+      {
+        "code": "000560",
+        "name": "我爱我家",
+        "open_pct": -0.36,
+        "price": 2.66,
+        "stop_loss": 2.66,
+        "target": 2.96,
+        "vol_ratio": null,
+        "status": "触及止损",
+        "action": "严格执行止损，不抱侥幸"
+      },
+      {
+        "code": "002519",
+        "name": "银河电子",
+        "open_pct": -1.02,
+        "price": 4.83,
+        "stop_loss": 4.75,
+        "target": 5.29,
+        "vol_ratio": null,
+        "status": "小幅低开",
+        "action": "不及预期，保持警惕、设好止损"
+      },
+      {
+        "code": "000592",
+        "name": "平潭发展",
+        "open_pct": -1.17,
+        "price": 6.55,
+        "stop_loss": 6.65,
+        "target": 7.41,
+        "vol_ratio": null,
+        "status": "触及止损",
+        "action": "严格执行止损，不抱侥幸"
+      },
+      {
+        "code": "600664",
+        "name": "哈药股份",
+        "open_pct": -1.44,
+        "price": 4.75,
+        "stop_loss": 4.71,
+        "target": 5.25,
+        "vol_ratio": null,
+        "status": "小幅低开",
+        "action": "不及预期，保持警惕、设好止损"
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "open_pct": -1.57,
+        "price": 4.36,
+        "stop_loss": 4.34,
+        "target": 4.83,
+        "vol_ratio": null,
+        "status": "小幅低开",
+        "action": "不及预期，保持警惕、设好止损"
+      },
+      {
+        "code": "000525",
+        "name": "红太阳",
+        "open_pct": -2.84,
+        "price": 5.75,
+        "stop_loss": 5.8,
+        "target": 6.46,
+        "vol_ratio": null,
+        "status": "触及止损",
+        "action": "严格执行止损，不抱侥幸"
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "open_pct": -3.01,
+        "price": 9.25,
+        "stop_loss": 9.34,
+        "target": 10.4,
+        "vol_ratio": null,
+        "status": "触及止损",
+        "action": "严格执行止损，不抱侥幸"
+      }
+    ]
+  },
+  "mode": "实时竞价",
+  "picks": [],
+  "top_picks": [],
+  "groups": {},
+  "total_count": 0,
+  "top_count": 0,
+  "elapsed": 33.7
+}
