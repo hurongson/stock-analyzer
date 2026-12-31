@@ -1,7 +1,18 @@
 {
-  "has_anomaly": false,
-  "anomaly_count": 0,
-  "anomalies": [],
-  "summary": "盘中无异动，保持静默",
-  "check_time": "2026-12-30 14:38:38"
+  "has_anomaly": true,
+  "anomaly_count": 1,
+  "anomalies": [
+    {
+      "type": "板块级转强",
+      "level": "high",
+      "industry": "",
+      "avg_pct": 2.08,
+      "stock_count": 5383,
+      "leader": "301698",
+      "reason": "领涨股301698(301698)涨幅330.6%",
+      "description": "板块平均涨幅2.1%，5383只股票上涨"
+    }
+  ],
+  "summary": "板块级转强1起",
+  "check_time": "2026-12-31 14:49:33"
 }
